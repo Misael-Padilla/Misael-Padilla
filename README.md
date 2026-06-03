@@ -1,10 +1,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:880000&height=130&section=header" />
 
 <h1 align="center">Hola, soy Jorge Padilla</h1>
-<h3 align="center">Desarrollador Backend · Django · Python · Colombia 🇨🇴</h3>
+<h3 align="center">Desarrollador Backend · Django · Python · Sogamoso, Colombia 🇨🇴</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=cc0000&center=true&vCenter=true&width=550&lines=Construyo+sistemas+web+con+l%C3%B3gica+de+negocio+real;Django+%7C+Python+%7C+MySQL+%7C+Bootstrap+5;51+tests+automatizados+%E2%80%94+0+en+producci%C3%B3n;Sistema+ERP+desplegado+en+Railway+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=cc0000&center=true&vCenter=true&width=580&lines=Ing.+Electr%C3%B3nico+reconvertido+al+desarrollo+de+software;Django+%7C+Python+%7C+MySQL+%7C+Bootstrap+5;142+commits+%C2%B7+51+tests+%C2%B7+en+producci%C3%B3n;Sistema+ERP+desplegado+en+Railway+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,23 +15,42 @@
 
 ## Sobre mí
 
-Soy desarrollador backend recién graduado de Colombia. Me especializo en construir sistemas web con **Django** que resuelven problemas reales de negocio: inventario, facturación, roles de usuario, auditoría y backups automáticos.
+Ingeniero Electrónico reconvertido al desarrollo de software. Terminé el Tecnólogo en ADS en el SENA en 2026 y llevo 6 meses construyendo sistemas reales — mi proyecto principal es **SOLGASES**, un ERP completo desplegado en producción.
 
-No solo escribo código que funciona — escribo código que se puede verificar. Mi proyecto principal tiene **51 tests automatizados**, seguridad de nivel empresarial y está desplegado en producción.
+No solo escribo código que funciona — escribo código que se puede verificar. SOLGASES tiene **51 tests automatizados**, buenas prácticas de seguridad y **142 commits** en 2 meses de desarrollo activo.
 
 ```text
 Lo que hago bien:
-├── Modelar lógica de negocio compleja en Django
+├── Modelar lógica de negocio real en Django
 ├── Diseñar bases de datos relacionales con MySQL
 ├── Implementar seguridad: autenticación, roles, bloqueo por intentos
 ├── Escribir tests que detectan regresiones antes que el cliente
-└── Desplegar aplicaciones en producción (Railway, entornos cloud)
+└── Desplegar aplicaciones en producción (Railway)
 ```
 
 - 🔭 Proyecto en producción: **SOLGASES** — ERP para distribuidora de gases industriales
-- 🌱 Expandiendo hacia: APIs REST con Django REST Framework, Docker
+- 🌱 Aprendiendo: APIs REST con Django REST Framework · Docker · inglés técnico (Platzi)
 - 💬 Pregúntame sobre: Django, Python, MySQL, Bootstrap, despliegue en Railway
-- 📍 Colombia 🇨🇴 · Disponible para trabajo remoto o presencial
+- 📍 Sogamoso, Boyacá · Remoto preferible · presencial disponible
+
+---
+
+## Formación
+
+| Título | Institución | Año |
+|---|---|---|
+| Tecnólogo en Análisis y Desarrollo de Software | SENA Centro Nacional Minero, Morcá | 2026 |
+| Ingeniero Electrónico | Universidad Santo Tomás — Tunja | 2014 |
+
+---
+
+## Experiencia
+
+| Rol | Organización | Período |
+|---|---|---|
+| Practicante — Desarrollo de Software | SENA Centro Nacional Minero | Jul–Dic 2025 |
+
+🏆 **6.º puesto** en la categoría Ponencias — Encuentro Zonal SENA 2025, Línea TIC e IA · participantes de múltiples regiones de Colombia · puntuación promedio: 93/100
 
 ---
 
@@ -55,7 +74,6 @@ Lo que hago bien:
 
 **Testing & Calidad**
 
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Django Test](https://img.shields.io/badge/Django%20TestCase-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 **Herramientas y plataformas**
@@ -74,7 +92,7 @@ Lo que hago bien:
 > Plataforma web completa para una distribuidora de gases industriales. Gestión de inventario, compras, ventas, facturación, roles de usuario y backups automáticos programados.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Misael-Padilla/solgases/main/docs/images/dashboard.png" alt="SOLGASES Dashboard" width="80%" style="border-radius: 8px;" />
+  <img src="https://raw.githubusercontent.com/Misael-Padilla/solgases/main/docs/images/dashboard.png" alt="SOLGASES Dashboard" width="80%" />
 </p>
 
 <table>
@@ -85,6 +103,10 @@ Lo que hago bien:
   <tr>
     <td>📦 <strong>Repositorio</strong></td>
     <td><a href="https://github.com/Misael-Padilla/solgases">github.com/Misael-Padilla/solgases</a></td>
+  </tr>
+  <tr>
+    <td>📈 <strong>Desarrollo</strong></td>
+    <td>142 commits · 2 meses de desarrollo activo</td>
   </tr>
   <tr>
     <td>🧪 <strong>Tests</strong></td>
