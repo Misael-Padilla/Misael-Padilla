@@ -15,7 +15,7 @@
 
 ## Sobre mí
 
-Ingeniero Electrónico reconvertido al desarrollo de software. Terminé el Tecnólogo en ADS en el SENA en 2026 y llevo 6 meses construyendo sistemas reales — mi proyecto principal es **SOLGASES**, un ERP completo desplegado en producción.
+Ingeniero Electrónico y Tecnólogo en Desarrollo de Software especializado en el ecosistema Backend (Python/Django). Combino el rigor analítico de la ingeniería con la arquitectura de bases de datos relacionales para construir sistemas escalables. Recientemente desarrollé y desplegué en producción **SOLGASES**, un sistema ERP integral con transacciones atómicas y seguridad empresarial, respaldado por una suite de pruebas automatizadas. Orientado a resolver problemas de negocio mediante código limpio y verificable.
 
 No solo escribo código que funciona — escribo código que se puede verificar. SOLGASES tiene **51 tests automatizados**, buenas prácticas de seguridad y **142 commits** en 2 meses de desarrollo activo.
 
