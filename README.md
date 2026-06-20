@@ -4,7 +4,7 @@
 <h3 align="center">Desarrollador Backend · Django · Python · Sogamoso, Colombia 🇨🇴</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=cc0000&center=true&vCenter=true&width=580&lines=Ing.+Electr%C3%B3nico+reconvertido+al+desarrollo+de+software;Django+%7C+Python+%7C+MySQL+%7C+Bootstrap+5;142+commits+%C2%B7+51+tests+%C2%B7+en+producci%C3%B3n;Sistema+ERP+desplegado+en+Railway+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=cc0000&center=true&vCenter=true&width=600&lines=Ingeniero+Electr%C3%B3nico+%26+Backend+Developer;Python+%7C+Django+%7C+MySQL+%7C+Arquitectura+MVT;51+Tests+Automatizados+%C2%B7+140%2B+Commits;ERP+Industrial+en+Producci%C3%B3n+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
